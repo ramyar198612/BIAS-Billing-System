@@ -1,0 +1,13 @@
+
+Django==5.2.20
+djangorestframework==3.16.1
+djangorestframework-simplejwt==5.5.1
+django-cors-headers
+psycopg2-binary
+dj-database-url
+python-decouple
+Pillow
+reportlab
+openpyxl
+gunicorn
+whitenoise
